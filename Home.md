@@ -19,7 +19,7 @@ certain iteration.
 -  	Threshold for the loss function
 -  	Number of the algorithm iterations  	
 
-### Where Robert can be used?
+### Where Robest can be used?
 
   Algorithms of the RANSAC family are often used in computer vision, for example, for the simultaneous solution of the matching problem and the evaluation of the fundamental matrix associated with a pair of stereo cameras. In addition, due to their ability to detect outliers in the data, they can also be used in statistical tasks.
 
