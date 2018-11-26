@@ -1,6 +1,6 @@
 ### What is Robest?
 
-  Robest (Robust estimators) is a C++ library which includes a group of iterative methods (RANSAC family) for estimating the parameters of some geometric shapes mathematical models computed from a given dataset of points that corresponds a particular geometric shape. An important feature of these estimation methods is their accuracy and robustness, since they allow to solve one of the main problems that arises when estimating a geometric shape. Namely, they allow maintaining the efficiency of calculations despite the presence of outlying points and noise in the data.
+  Robest (Robust estimators) is a C++ library which includes a group of iterative methods for estimating the parameters of some geometric shapes mathematical models computed from a given dataset of points that corresponds a particular geometric shape. An important feature of these estimation methods is their accuracy and robustness, since they allow to solve one of the main problems that arises when estimating a geometric shape. Namely, they allow maintaining the efficiency of calculations despite the presence of outlying points and noise in the data.
 
 ### How Robest works?
 
