@@ -1,8 +1,8 @@
 ### Content
 ***
 * [Library description](#description)
-    * [Source](#source)
-    * [Fitting subclasses and tests](#tests)
+    [Source](#source)
+    [Fitting subclasses and tests](#tests)
 
 * [Tutorial](#tutorial)
     * [1. Creating a project and adding a library](#part1)
