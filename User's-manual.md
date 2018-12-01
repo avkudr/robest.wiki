@@ -73,14 +73,14 @@ The goal of our small project will be to identify a straight line based on a set
 
 In Principle, the original data format may be any one that C++ can work with. However, the structure of the data should be as clear as possible. In our case, the data are presented as a table with the coordinates of the points in the Cartesian system (Fig. 1).
 
-Some image, comming soon ....
-
-*Fig. 1.: Dataset of points*
-
+<p align="center"> Some image, comming soon .... </p>
+<p align="center"> <i>Fig. 1.: Dataset of points </p>
 
 Visually, it is noticeable that among the general set of points, we can distinguish a group that follows a certain linear law, and the goal of the line fitting algorithm is to determine this law. In other words, it calculates the most appropriate parameters **a** and **b** for the function of the following form:
 
-*y = a ⋅ x + b*
+<p align="center">
+<i>y(x) = a ⋅ x + b
+</p>
 
 #### 3. Initialization and choose the parameters
 
@@ -150,9 +150,9 @@ As a pointer, we have already defined the fit of the `lineFitting`. The threshol
 
 *The second way*: you can use the default value. It is calculated according to the following formula:
 
-Some image, comming soon ....
+<p align="center"> Some image, comming soon .... </p>
 
-*Fig. 2.: Formula for calculating the number of iterations*
+<p align="center"> <i>Fig. 2.: Formula for calculating the number of iterations </p>
 
 Where __ is the probability of successful completion of the algorithm, __ is the inliers ratio, __ is the data size.
 
@@ -191,9 +191,9 @@ After solving the problem, it remains only to display the results:
 
 As parameters, the algorithm returned two values. And now we can return to the Expel file and build the resulting model (Fig. 3)
 
-Some image, comming soon ....
+<p align="center"> Some image, comming soon .... </p>
 
-*Fig. 3.: Demonstration of the result of the line fitting algorithm* 
+<p align="center"> <i>Fig. 3.: Demonstration of the result of the line fitting algorithm </p>
 
 
 As we can see, the algorithm was really able to build a correcting model, despite the large number of outliers in dataset. 
