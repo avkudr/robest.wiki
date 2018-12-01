@@ -86,7 +86,7 @@ The goal of our small project will be to identify a straight line based on a set
 In Principle, the original data format may be any one that C++ can work with. However, the structure of the data should be as clear as possible. In our case, the data are presented as a table with the coordinates of the points in the Cartesian system (Fig. 1).
 
 <p align="center">
-<img src="https://github.com/avkudr/robest/wiki/images/Figure_1.jpg" width="50%">
+<img src="https://github.com/avkudr/robest/wiki/images/Figure_1.jpg" width="65%">
 </p>
 <p align="center"> <i>Fig. 1.: Dataset of points </p>
 
