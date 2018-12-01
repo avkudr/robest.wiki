@@ -73,7 +73,9 @@ The goal of our small project will be to identify a straight line based on a set
 
 In Principle, the original data format may be any one that C++ can work with. However, the structure of the data should be as clear as possible. In our case, the data are presented as a table with the coordinates of the points in the Cartesian system (Fig. 1).
 
-<p align="center"> Some image, comming soon .... </p>
+<p align="center">
+<img src="https://github.com/avkudr/robest/wiki/images/Figure_1.jpg" width="50%">
+</p>
 <p align="center"> <i>Fig. 1.: Dataset of points </p>
 
 Visually, it is noticeable that among the general set of points, we can distinguish a group that follows a certain linear law, and the goal of the line fitting algorithm is to determine this law. In other words, it calculates the most appropriate parameters **a** and **b** for the function of the following form:
@@ -150,11 +152,13 @@ As a pointer, we have already defined the fit of the `lineFitting`. The threshol
 
 *The second way*: you can use the default value. It is calculated according to the following formula:
 
-<p align="center"> Some image, comming soon .... </p>
+<p align="center"> 
+<img src="https://github.com/avkudr/robest/wiki/images/Figure_2.jpg" width="20%">
+</p>
 
 <p align="center"> <i>Fig. 2.: Formula for calculating the number of iterations </p>
 
-Where __ is the probability of successful completion of the algorithm, __ is the inliers ratio, __ is the data size.
+Where ***p*** is the probability of successful completion of the algorithm, ***w*** is the inliers ratio, ***n*** is the size of the data set.
 
 It is worth noting that if the value of the number of iterations obtained as a result of automatic calculation will exceed 50000, the function `calculateIterationsNb` will return the value of 50000.
 
@@ -191,7 +195,9 @@ After solving the problem, it remains only to display the results:
 
 As parameters, the algorithm returned two values. And now we can return to the Expel file and build the resulting model (Fig. 3)
 
-<p align="center"> Some image, comming soon .... </p>
+<p align="center"> 
+<img src="https://github.com/avkudr/robest/wiki/images/Figure_3.jpg" width="50%">
+</p>
 
 <p align="center"> <i>Fig. 3.: Demonstration of the result of the line fitting algorithm </p>
 
