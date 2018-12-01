@@ -1,6 +1,18 @@
-### Library description
+### Content
 ***
-#### Source
+* [Library description](#description)
+    * [Source](#source)
+    * [Fitting subclasses and tests](#tests)
+
+* [Tutorial](#tutorial)
+    * [1. Creating a project and adding a library](#part1)
+    * [2. Preparing the dataset](#part2)
+    * [3. Initialization and choose the parameters](#part3)
+    * [4. Solving and analysis the results](#part4)
+
+### Library description <a name="description"></a>
+***
+#### Source <a name="source"></a>
 
 The source code of the library is located in the file "robest.hpp". It is very compact and its entire basic structure  is divided into two classes:
 
@@ -20,7 +32,7 @@ At the moment, the library has 3 main algorithms implemented, they are presented
 
 Since these subclasses are also abstract, this makes it impossible to instantiate them. In order to be able to use them, first of all it is necessary to define all virtual methods of the class `EstimationProblem`.
 
-#### Fitting subclasses and tests
+#### Fitting subclasses and tests <a name="tests"></a>
 
 In addition to the source code, which is the main body of the library, in the tests folder you can find several examples for implementing the fitting algorithms:
 
@@ -35,13 +47,13 @@ It is worth noting that these implementations of the fitting algorithms are not 
 
 To test the fitting algorithms, we use Google tests. To get acquainted with the basic principles and features of these kinds of tests, read the documentation (link).
 
-### Tutorial
+### Tutorial <a name="tutorial"></a>
 ***
 This tutorial demonstrates the basic principles of working with the library using the example of fitting a straight line from some data set.
 
 In this example we use *CMAKE* to build a project. 
 
-#### 1. Creating a project and adding a library
+#### 1. Creating a project and adding a library <a name="part1"></a>
 
 First of all, create a folder of `/robestExample` which will contain all the necessary elements for building the project, namely, a `CMakeLists.txt` and a `/source` folder with the source code of the project. 
 
@@ -67,7 +79,7 @@ Now you can proceed to filling out `CMakeLists.txt` and writing the source code 
 
 The project source file name will be `robestApp.cpp`. 
 
-#### 2. Preparing the dataset
+#### 2. Preparing the dataset <a name="part2"></a>
 
 The goal of our small project will be to identify a straight line based on a set of fixed data presented in the form of a Excel table. 
 
@@ -84,7 +96,7 @@ Visually, it is noticeable that among the general set of points, we can distingu
 <i>y(x) = a ⋅ x + b
 </p>
 
-#### 3. Initialization and choose the parameters
+#### 3. Initialization and choose the parameters <a name="part3"></a>
 
 - **Include the libraries**
 
@@ -162,7 +174,7 @@ Where ***p*** is the probability of successful completion of the algorithm, ***w
 
 It is worth noting that if the value of the number of iterations obtained as a result of automatic calculation will exceed 50000, the function `calculateIterationsNb` will return the value of 50000.
 
-#### 4. Solving and analysis the results
+#### 4. Solving and analysis the results <a name="part4"></a>
 
 - **Solving the problem**
 
